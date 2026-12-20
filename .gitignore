@@ -1,0 +1,26 @@
+# ARA 2626 — Meteorologist · Rain (local-first static page)
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (tests only; no dependencies are required)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Local observation logs and exports — keep personal station data out of git
+*.local.md
+observations/
+exports/
+
+# Build / deployment artifacts (GitHub Pages serves the repository root)
+dist/
+_site/
+.cache/
